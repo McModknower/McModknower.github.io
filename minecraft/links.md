@@ -38,6 +38,8 @@ Here are mods made to fix specific bugs, which you should only install when you 
 - [Feature Recycler](https://modrinth.com/mod/feature-recycler)
   fixes `java.lang.IllegalStateException: Feature order cycle found, involved sources:` for 1.20.1 and 1.21.1.
 - [Cyanide](https://modrinth.com/mod/cyanide) improves the error messages for errors in the world generation part of datapacks.
+- [Unresolved Mod Fixes](https://www.curseforge.com/minecraft/mc-mods/unresolved-mod-fixes)
+  fixes a bunch of different things, like `java.lang.IllegalStateException: Adding duplicate value 'RecordCodec[UnitDecoder[com.gametechbc.traveloptics.loot.KeyLootModifier`. See its description for more info.
 
 ## Discord Invite Links
 - Modded Minecraft Discord: https://discord.gg/moddedmc  
