@@ -15,9 +15,9 @@ Modded Minecraft Link Collection
 There are some lists out there:
 
 - https://github.com/Polytetrafluoroethylene-PTFE/MC-Optimization-Guide/tree/main/mods-n-stuff <-- looks like its regularly updated
-- https://modpack-dev-knowledgebase.github.io/modpack-dev-wiki/wiki/useful-mods/ <-- last update 3 months ago, not well updated (according to its author @h.mmm on 2026-12-03 on discord)
+- https://modpack-dev-knowledgebase.github.io/modpack-dev-wiki/wiki/useful-mods/ <-- last update 3 months ago
 - https://github.com/TheUsefulLists/UsefulMods/tree/main/Performance <-- last updated 2025-12-08
-- https://superstormer.github.io/useful-mods/ <-- last updated 2024-06-23, but here you can select for client/server only mods
+- https://superstormer.github.io/useful-mods/ <-- last updated 2024-06-23, but here you can select for client/server only mods, not well updated (according to its author @h.mmm on 2026-12-03 on discord)
 
 ## Performance Measuring
 - https://spark.lucko.me General performance measuring mod, good web viewer, great start if you have a problem
